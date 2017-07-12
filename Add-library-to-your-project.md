@@ -50,5 +50,12 @@ Delete this lines in all build.gradle module:
 ```gradle
 apply plugin: 'com.github.dcendents.android-maven'
 group='com.github.pedroSG94'
+```
 
+Add builder module to your build.gradle:
+
+```gradle
+dependencies {
+  compile project(':builder')
+}
 ```
