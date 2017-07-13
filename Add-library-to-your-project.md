@@ -29,7 +29,7 @@ allprojects {
   }
 }
 dependencies {
-  compile 'com.github.pedroSG94.rtmp-rtsp-stream-client-java:builder:1.0.6'
+  compile 'com.github.pedroSG94.rtmp-rtsp-stream-client-java:builder:1.0.7'
 }
 
 ```
