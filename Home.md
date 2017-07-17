@@ -7,7 +7,7 @@ rtmp-rtsp-stream-client-java is a Android library for stream audio and video to 
 
 ## How does this work?
 
-This library get audio and video data, encode it in ACC and H264 respectively and send it to rtsp or rtmp module to stream.
+This library get audio and video data, encode it in AAC and H264 respectively and send it to rtsp or rtmp module to stream.
 
 In rtsp module create a RTP packets of video and audio and send to server. In rtmp module create a RTP packets of video and audio, encapsulate it in flv packets and send to server.
 
