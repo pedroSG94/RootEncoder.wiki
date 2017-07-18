@@ -6,11 +6,9 @@ This library require this permissions in your AndroidManifest.xml:
 
 ```xml
 <uses-permission android:name="android.permission.INTERNET" />
-<!--BuilderBase or BuilderSurfaceModeBase-->
 <uses-permission android:name="android.permission.RECORD_AUDIO" />
 <uses-permission android:name="android.permission.CAMERA" />
-<!--BuilderFromFileBase-->
-<uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+<uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
 ```
 
 Remember that you need get runtime permissions in Android API 23+.
