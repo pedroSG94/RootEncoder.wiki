@@ -27,7 +27,7 @@ allprojects {
   }
 }
 dependencies {
-  compile 'com.github.pedroSG94.rtmp-rtsp-stream-client-java:builder:1.1.0'
+  compile 'com.github.pedroSG94.rtmp-rtsp-stream-client-java:rtplibrary:1.1.1'
 }
 
 ```
@@ -40,7 +40,7 @@ Download the project:
 
 `git clone https://github.com/pedroSG94/rtmp-rtsp-stream-client-java.git`
 
-Import modules builder, encoder, rtmp and rtsp to your project.
+Import modules rtplibrary, encoder, rtmp and rtsp to your project.
 
 Delete this lines in all build.gradle module:
 
