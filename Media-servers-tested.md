@@ -3,7 +3,7 @@ This is a list of servers tested for me.
 
 Media server that is not in this list it should work. If you have some problem with a media server open an issue with server name, version and problem.
 
-Platforms like YouTube or Facebook is not included but should work (YouTube and Facebook are testing and working). 
+Platforms like YouTube or Facebook is not included but should work (YouTube and Facebook are tested and working). 
 
 ## RTMP
 
