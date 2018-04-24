@@ -44,7 +44,7 @@ Download the project:
 
 `git clone https://github.com/pedroSG94/rtmp-rtsp-stream-client-java.git`
 
-Import modules rtplibrary, encoder, rtmp and rtsp to your project.
+Import modules rtplibrary, encoder, rtmp and rtsp to your project (In Android Studio you can find import module option in File -> New -> Import Module...).
 
 Delete this lines in all build.gradle module:
 
