@@ -13,5 +13,27 @@ If you want add a filter to stream you only need use setFilter method. Example s
 ```java
 rtmpCamera1.getGlInterface().setFilter(new GreyScaleFilterRender());
 ```
+## Multiple filters
 
-Also you can do your own filter if you extend from [BaseFilterRender](https://github.com/pedroSG94/rtmp-rtsp-stream-client-java/blob/master/encoder/src/main/java/com/pedro/encoder/input/gl/render/filters/BaseFilterRender.java) class. I recommend you see [GreyScaleFilterRender](https://github.com/pedroSG94/rtmp-rtsp-stream-client-java/blob/master/encoder/src/main/java/com/pedro/encoder/input/gl/render/filters/GreyScaleFilterRender.java) class that is the most easy filter in the library to know how to work it and create your own filter.
+You can use multiple filters at time. In this case you should select max number of filters in OpenGlView attrs:
+
+```xml
+app:numFilters="2"
+```
+Or modify it by code before create stream object:
+```java
+ManagerRender.numFilters = 2;
+rtmpFromFile = new RtmpFromFile(context, connectChecker, videoDecoderInterface, audioDecoderInterface);
+```
+
+Now, you can set multiple filters by position:
+
+```java
+//Greyscale + basic deformation
+rtmpCamera1.getGlInterface().setFilter(0, new GreyScaleFilterRender());
+rtmpCamera1.getGlInterface().setFilter(1, new BasicDeformationFilterRender());
+```
+
+## Create your filter
+
+You can do your own filter if you extend from [BaseFilterRender](https://github.com/pedroSG94/rtmp-rtsp-stream-client-java/blob/master/encoder/src/main/java/com/pedro/encoder/input/gl/render/filters/BaseFilterRender.java) class. I recommend you see [GreyScaleFilterRender](https://github.com/pedroSG94/rtmp-rtsp-stream-client-java/blob/master/encoder/src/main/java/com/pedro/encoder/input/gl/render/filters/GreyScaleFilterRender.java) class that is the most easy filter in the library to know how to work it and create your own filter.
