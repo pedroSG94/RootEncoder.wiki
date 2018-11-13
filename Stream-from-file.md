@@ -3,7 +3,7 @@
 This mode provide you an easy way to stream a local file to server totally in background mode.
 You are only limited by your decoders and encoders device because you need the codecs used for your file.
 
-Also you can stream a file that is stored in the web using url. If audio codec is not supported you only will see video. Video urls tested and working (only video):
+Also you can stream a file that is stored in the web using url. If audio codec is not supported you will see only video. Video urls tested and working (only video):
 
 https://gist.github.com/jsturgis/3b19447b304616f18657
 
