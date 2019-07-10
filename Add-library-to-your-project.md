@@ -58,6 +58,6 @@ Add rtplibrary module to your build.gradle:
 
 ```gradle
 dependencies {
-  compile project(':rtplibrary')
+  implementation project(':rtplibrary')
 }
 ```
