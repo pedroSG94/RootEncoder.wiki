@@ -7,8 +7,34 @@ You can select manually your video bitrate on fly with this method:
 ```java
 rtmpCamera1.setVideoBitrateOnFly(bitrate);
 ```
-Also you can set auto adaptive video bitrate. Code example:
+Also you can set auto adaptive video bitrate. 
 
+Code example:
+
+## Version 1.6.4+
+```java
+  //class needed
+  private BitrateAdapter bitrateAdapter;
+
+  @Override
+  public void onConnectionSuccessRtmp() {
+    bitrateAdapter = new BitrateAdapter(new BitrateAdapter.Listener() {
+
+      @Override
+      public void onBitrateAdapted(int bitrate) {
+        rtmpCamera1.setVideoBitrateOnFly(bitrate);
+      }
+    });
+    bitrateAdapter.setMaxBitrate(rtmpCamera1.getBitrate());
+  }
+
+  @Override
+  public void onNewBitrateRtmp(long bitrate) {
+    if (bitrateAdapter != null) bitrateAdapter.adaptBitrate(bitrate);
+  }
+```
+
+## Deprecated
 ```java
 //classes needed
   private ConnectionClassManager connectionClassManager;
