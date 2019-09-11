@@ -9,10 +9,9 @@ This library require this permissions in your AndroidManifest.xml:
 <uses-permission android:name="android.permission.RECORD_AUDIO" />
 <uses-permission android:name="android.permission.CAMERA" />
 <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
-<!--some devices need it-->
-<uses-feature android:name="android.hardware.camera" />
-<uses-feature android:name="android.hardware.camera2.full" />
-<uses-feature android:name="android.hardware.camera2.autofocus" />
+<!--Optional for play store-->
+<uses-feature android:name="android.hardware.camera" android:required="false" />
+<uses-feature android:name="android.hardware.camera.autofocus" android:required="false" />
 ```
 
 Remember that you need get runtime permissions in Android API 23+.
