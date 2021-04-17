@@ -7,9 +7,15 @@ This methods can be used on preview and streaming. If you call it beofre start p
 
 The limitation of this feature could change depend of device. Few devices only support 1 face limit or directly no support for it.
 
-Also, eyes and mouth points are no parsed because most of device don't support it.
+Also, eyes and mouth points are no parsed because most of device don't support it. 
 
-If your device support it you can get point provided by camera1 and camera2 api using faces provided by onGetFaces callback and parse it yourself.
+If you device support detect eyes and mouth in camera2 api this mode is selected by the library:
+https://developer.android.com/reference/android/hardware/camera2/CameraMetadata#STATISTICS_FACE_DETECT_MODE_FULL
+
+With camera1 api you can't configure it and it is selected automatically.
+
+
+If your device support it you can get point provided by camera1 and camera2 api using faces provided by onGetFaces callback and parse it yourself. If it is not supported, that values will be null.
 
 ## Camera1
 
