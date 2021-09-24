@@ -19,6 +19,8 @@ rtmpCamera1.getGlInterface().setFilter(new GreyScaleFilterRender());
 
 In this version, the filters was refactored to remove or add filters dinamically without limitations. This produce a better performance in most of cases respect of previous versions.
 
+**You must set numFilters value to 0 or less if you want enable this feature, by default default numFilters is 0.**
+
 Actually, it is working like if you are using a java ArrayList class with the following options:
 ```java
   /**
