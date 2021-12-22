@@ -45,12 +45,12 @@ Download the project:
 
 Import modules rtplibrary, encoder, rtmp and rtsp to your project (In Android Studio you can find import module option in File -> New -> Import Module...).
 
-Delete this lines in all build.gradle module:
+Add this lines in to build.gradle project. Also, you can replace the variable value manually in each build.gradle module:
 
 
 ```gradle
-apply plugin: 'com.github.dcendents.android-maven'
-group='com.github.pedroSG94'
+  ext.version_code = 214
+  ext.version_name = "2.1.4"
 ```
 
 Add rtplibrary module to your build.gradle:
