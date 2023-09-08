@@ -1,9 +1,9 @@
-# Welcome to the rtmp-rtsp-stream-client-java wiki!
+# Welcome to the RootEncoder wiki!
 
 
-## What is rtmp-rtsp-stream-client-java?
+## What is RootEncoder?
 
-rtmp-rtsp-stream-client-java is a Android library for stream audio and video to a media server in RTMP or RTSP protocols.
+RootEncoder (rtmp-rtsp-stream-client-java) is a stream encoder to push video/audio to media servers using protocols RTMP, RTSP and SRT with all code written in Java/Kotlin 
 
 ## How does this work?
 
