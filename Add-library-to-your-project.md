@@ -41,22 +41,22 @@ If you want check other version you can see all versions in my [jitpack](https:/
 
 Download the project:
 
-`git clone https://github.com/pedroSG94/rtmp-rtsp-stream-client-java.git`
+`git clone https://github.com/pedroSG94/RootEncoder.git`
 
-Import modules rtplibrary, encoder, rtmp and rtsp to your project (In Android Studio you can find import module option in File -> New -> Import Module...).
+Import modules library, encoder, rtmp, rtsp and srt to your project (In Android Studio you can find import module option in File -> New -> Import Module...).
 
 Add this lines in to build.gradle project. Also, you can replace the variable value manually in each build.gradle module:
 
 
 ```gradle
-  ext.version_code = 214
-  ext.version_name = "2.1.4"
+  ext.version_code = 227
+  ext.version_name = "2.2.7"
 ```
 
-Add rtplibrary module to your build.gradle:
+Add library module to your build.gradle:
 
 ```gradle
 dependencies {
-  implementation project(':rtplibrary')
+  implementation project(':library')
 }
 ```
