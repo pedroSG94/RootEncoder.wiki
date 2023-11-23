@@ -7,6 +7,10 @@ Platforms like YouTube or Facebook is not included but should work (YouTube and 
 
 ## RTMP
 
+### Mediamtx
+
+https://github.com/bluenviron/mediamtx
+
 ### Srs
 
 https://github.com/ossrs/srs
@@ -41,6 +45,10 @@ Not working for now (I don't know the reason but connection is not detected).
 http://umediaserver.net/umediaserver/index.html
 
 ## RTSP
+
+### Mediamtx
+
+https://github.com/bluenviron/mediamtx
 
 ### node-rtsp-rtmp-server
 
