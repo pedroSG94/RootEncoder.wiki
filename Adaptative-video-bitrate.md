@@ -56,7 +56,7 @@ Where videoBitrate is the value set to prepareVideo method.
     connectionClassManager.register(new ConnectionClassManager.ConnectionClassStateChangeListener() {
       @Override
       public void onBandwidthStateChange(double bandwidth) {
-        AdapterBitrateParser.parseBitrate(rtmpCamera1.getBitrate(), (int)bandwidth, new AdapterBitrateParser.Callback() {
+        AdapterBitrateParser.parseBitrate(videoBitrate, (int)bandwidth, new AdapterBitrateParser.Callback() {
           @Override
           public void onNewBitrate(int bitrate) {
             rtmpCamera1.setVideoBitrateOnFly(bitrate);
@@ -81,6 +81,8 @@ rtmpCamera1.startStream(etUrl.getText().toString());
 uploadBandwidthSampler.stopSampling();
 rtmpCamera1.stopStream();
 ```
+Where videoBitrate is the value set to prepareVideo method.
+
 ### Optionally you can:
 ```java
 //Let library auto calculate your max video bitrate related by your resolution.
