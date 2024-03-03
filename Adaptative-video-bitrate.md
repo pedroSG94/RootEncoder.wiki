@@ -25,7 +25,7 @@ Code example:
         rtmpCamera1.setVideoBitrateOnFly(bitrate);
       }
     });
-    bitrateAdapter.setMaxBitrate(rtmpCamera1.getBitrate());
+    bitrateAdapter.setMaxBitrate(videoBitrate);
   }
 
   @Override
@@ -33,6 +33,7 @@ Code example:
     if (bitrateAdapter != null) bitrateAdapter.adaptBitrate(bitrate);
   }
 ```
+Where videoBitrate is the value set to prepareVideo method.
 
 ## Deprecated
 ```java
