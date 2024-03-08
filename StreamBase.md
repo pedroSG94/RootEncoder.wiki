@@ -11,7 +11,7 @@ All code and features in this section can be used with the following classes:
 
 [RtmpStream](https://github.com/pedroSG94/RootEncoder/blob/master/library/src/main/java/com/pedro/library/rtmp/RtmpStream.kt), [RtspStream](https://github.com/pedroSG94/RootEncoder/blob/master/library/src/main/java/com/pedro/library/rtsp/RtspStream.kt), [SrtStream](https://github.com/pedroSG94/RootEncoder/blob/master/library/src/main/java/com/pedro/library/srt/SrtStream.kt), [UdpStream](https://github.com/pedroSG94/RootEncoder/blob/master/library/src/main/java/com/pedro/library/udp/UdpStream.kt) and [GenericStream](https://github.com/pedroSG94/RootEncoder/blob/master/library/src/main/java/com/pedro/library/generic/GenericStream.kt)
 
-## Quick start
+# Quick start
 
 First of all we need create an instance of the class. Using Camera2 and Microphone by default:
 
@@ -67,7 +67,7 @@ After all the work we need call to release to avoid problems:
 genericStream.release()
 ```
 
-## Change video or audio sources on fly
+# Change video or audio sources on fly
 
 We can change video or audio sources of the stream on fly using this methods:
 ```kotlin
