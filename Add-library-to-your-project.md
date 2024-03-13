@@ -30,7 +30,7 @@ allprojects {
   }
 }
 dependencies {
-  implementation 'com.github.pedroSG94.RootEncoder:library:2.4.0'
+  implementation 'com.github.pedroSG94.RootEncoder:library:2.4.3'
 }
 
 ```
@@ -53,8 +53,8 @@ Add this lines in to root build file in the project.
 ```gradle
 buildscript {
     ext.libraryGroup = "com.github.pedroSG94"
-    ext.vCode = 234
-    ext.vName = "2.3.4"
+    ext.vCode = 243
+    ext.vName = "2.4.3"
     ext.coroutinesVersion = "1.7.3"
     ext.junitVersion = "4.13.2"
     ext.mockitoVersion = "5.2.1"
@@ -68,8 +68,8 @@ buildscript {
 
 ```kts
 val libraryGroup by rootProject.extra { "com.github.pedroSG94" }
-val vCode by rootProject.extra { 240 }
-val vName by rootProject.extra { "2.4.0" }
+val vCode by rootProject.extra { 243 }
+val vName by rootProject.extra { "2.4.3" }
 val coroutinesVersion by rootProject.extra { "1.7.3" }
 val junitVersion by rootProject.extra { "4.13.2" }
 val mockitoVersion by rootProject.extra { "5.2.1" }
