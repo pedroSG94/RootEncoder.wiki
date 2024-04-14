@@ -84,3 +84,14 @@ try {
 }
 
 ```
+
+# Audio and Audio sources usage
+
+You can use video and audio source methods anytime this way:
+
+```kotlin
+(genericStream.videoSource as Camera2Source).switchCamera()
+(genericStream.audioSource as MicrophoneSource).mute()
+```
+
+The idea is get videoSource or audioSource from the stream class and cast it to the current source used. This way you can use all methods of this class. This allow you use dedicated methods in a source
