@@ -11,7 +11,7 @@ This library get audio and video data, encode it in AAC, G711, OPUS, H264, H265 
 
 This library use [MediaCodec](https://developer.android.com/reference/android/media/MediaCodec.html) Android class to do hardware encoding.
 
-### What is the different in the 4 builders base?
+### What is the different in the 5 builders base?
 
 The different of this builders is the form that you get audio and video data to encode.
 
