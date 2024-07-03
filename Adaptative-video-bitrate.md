@@ -17,7 +17,7 @@ Code example:
   private BitrateAdapter bitrateAdapter;
 
   @Override
-  public void onConnectionSuccessRtmp() {
+  public void onConnectionSuccess() {
     bitrateAdapter = new BitrateAdapter(new BitrateAdapter.Listener() {
 
       @Override
@@ -29,7 +29,7 @@ Code example:
   }
 
   @Override
-  public void onNewBitrateRtmp(long bitrate) {
+  public void onNewBitrate(long bitrate) {
     if (bitrateAdapter != null) bitrateAdapter.adaptBitrate(bitrate);
   }
 ```
