@@ -22,7 +22,7 @@ val genericStream = GenericStream(context, connectChecker)
 Or Add other video or audio source:
 
 ```kotlin
-val genericStream = GenericStream(context, , connectChecker, Camera2Source(context), MicrophoneSource())
+val genericStream = GenericStream(context, connectChecker, Camera2Source(context), MicrophoneSource())
 ```
 
 At this point we can configure the video or audio source depend of the requirements:
