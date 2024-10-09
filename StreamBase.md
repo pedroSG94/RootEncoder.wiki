@@ -95,3 +95,5 @@ You can use video and audio source methods anytime this way:
 ```
 
 The idea is get videoSource or audioSource from the stream class and cast it to the current source used. This way you can use all methods of this class. This allow you use dedicated methods in a source
+
+# [Documentation of all methods allowed using StreamBase](https://pedrosg94.github.io/RootEncoder/library/com.pedro.library.base/-stream-base/index.html)
