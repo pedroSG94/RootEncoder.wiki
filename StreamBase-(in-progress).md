@@ -62,7 +62,7 @@ if (!genericStream.isStreaming) {
 } else genericStream.stopRecord()
 ```
 
-After all the work we need call to release to avoid problems:
+After all the work we need to release resources:
 ```kotlin
 genericStream.release()
 ```
