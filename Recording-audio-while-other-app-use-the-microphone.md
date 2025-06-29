@@ -1,7 +1,11 @@
-To allow this feature we will need 2 requirements:
+The guide show you how to allow your app to record audio from the microphone while other app use it. This way you can use microphone at same time that other apps.
+
+To allow this feature you will need 2 requirements:
 
 - Accessibility permissions
 - Android 10+
+
+Remember that Accessibility permissions is a really sensitive permission and Google request you to explain the reason to use it clearly. Otherwise, Google can reject you the app in the Play store.
 
 ## Declare service in manifest file
 
@@ -18,7 +22,7 @@ In manifest:
             android:resource="@xml/accessibility_service" />
     </service>
 ```
-Create accessibility_service XML:
+Create accessibility_service XML (in description you should use a text to explain the use of this permission):
 ```xml
 <accessibility-service
     xmlns:android="http://schemas.android.com/apk/res/android"
@@ -64,7 +68,7 @@ Create accessibility_service XML:
 ## Create an AccessibilityService
  
 Now, we need create a class to stream using this feature. Remember use MediaRecorder.AudioSource.MIC as audioSource ( no tested with others sources you can test it yourself.
-You can use this code as example:
+This is a code adapted from the app example in this repository. You can use this code as example:
 ```kotlin
 /*
  * Copyright (C) 2024 pedroSG94.
